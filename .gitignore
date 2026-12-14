@@ -1,0 +1,36 @@
+# ==== Carpetas de compilación ====
+bin/
+obj/
+packages/
+
+# ==== Archivos de Visual Studio ====
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ==== Archivos de compilados ====
+*.dll
+*.exe
+*.pdb
+*.xml
+
+# ==== NuGet ====
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ==== Sistema ====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ==== Logs ====
+*.log
+
+# ==== Base de datos local ====
+*.db
+*.db-shm
+*.db-wal
